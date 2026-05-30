@@ -1,0 +1,6 @@
+[submodule "repo1"]
+	path = repo1
+	url = https://github.com/himankpatidar04/repo1.git
+[submodule "payment"]
+	path = payment
+	url = https://github.com/himankpatidar04/repo1.git
